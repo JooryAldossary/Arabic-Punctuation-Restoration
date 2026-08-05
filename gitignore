@@ -1,0 +1,50 @@
+# Competition data and generated submissions
+train.csv
+test.csv
+sample_submission.csv
+submission.csv
+
+# Training runs and saved model checkpoints
+run_*/
+best_*/
+checkpoint-*/
+outputs/
+results/
+
+# Model weight files
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Hugging Face cache and metadata
+.cache/
+huggingface/
+__huggingface_repos__.json
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Python cache and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
