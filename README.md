@@ -89,7 +89,7 @@ The default random seed is `42`. Results may vary slightly depending on the GPU,
 
 Developed collaboratively for the Muraqqam Challenge.
 
-- Joory Ali Aldossary
+- Joory Aldossary
 - Muhannad Aldossary
 
 ## Acknowledgements
