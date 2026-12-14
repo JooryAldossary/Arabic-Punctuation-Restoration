@@ -85,6 +85,13 @@ The pretrained models are downloaded from Hugging Face at runtime. Their weights
 
 The default random seed is `42`. Results may vary slightly depending on the GPU, library versions, and runtime environment.
 
+## Contributors
+
+Developed collaboratively for the Muraqqam Challenge.
+
+- Joory Ali Aldossary
+- Muhannad Aldossary
+
 ## Acknowledgements
 
 This project was created as a submission to the Muraqqam Challenge. Thanks to the challenge organizers and the King Salman Global Academy for Arabic Language for supporting Arabic NLP research and development.
